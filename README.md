@@ -1,5 +1,6 @@
 # 🛍️ ShopEase – E-Commerce Storefront
-
+- Live Demo: https://shopease-ecommerce-store-5niz.onrender.com/
+- GitHub: https://github.com/kakumurimounika3-sketch/shopease-react-ecommerce
 ShopEase is a responsive e-commerce web application built using React. It allows users to browse products, search and filter items, view product details, and manage their shopping cart.
 
 ## ✨ Features
